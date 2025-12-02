@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Medicação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <div class="app-container">
+        <header>
+            <h1>💊 Minha Medicação</h1>
+            <p>Controle seus horários</p>
+        </header>
+        
+        <div class="lista-container">
+            <div class="card-formulario">
+                <input type="text" id="nomeRemedio" placeholder="Seu remédio">
+                <div class="linha-dupla">
+                    <input type="number" id="dosagemRemedio" placeholder="Dose (apenas números)" min="0">
+                    
+
+                    <select id="unidadeRemedio">
+                        <option value="mg">mg</option>
+                        <option value="gotas">gotas</option>
+                        <option value="ml">ml</option>
+                        <option value="comprimidos"> comprimidos</option>
+                        <option value="g">gramas</option>
+                    </select>
+                    <input type="time" id="horarioRemedio">
+                </div>
+                <button onclick="adicionarRemedio()">Salvar Agendamento</button> 
+            </div>
+
+            <h2>📅 Lista de remédios agendados:</h2>
+            <ul id="listaRemedios">
+                </ul>
+        </div>    
+    </div>
+    <script src="javascript.js"></script>
+</body>
+</html>

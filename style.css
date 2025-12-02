@@ -1,0 +1,89 @@
+body {
+    background-color: #234d4d;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center; 
+}
+
+.app-container { 
+    background-color:#277399;
+    color: #f0f1f1; 
+    width: 400px;
+    padding: 2rem;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0 ,0 ,0 ,0.1);
+   
+    
+
+}
+button {
+    transition: background-color 0.5s;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+} 
+button:hover {
+    background-color:#0056b3;
+    cursor: pointer;
+
+}
+
+button:active {
+    transform: scale(1.01);
+}
+header{
+    width: fit-content;
+    margin: 0 auto;
+    text-align:center;
+    margin-bottom: 2rem;
+}
+.card-formulario{
+    display:flex;
+    flex-direction:column;
+    gap: 10px;
+
+}
+.linha-dupla {
+display: flex ;
+gap: 1rem; 
+margin-bottom: 10px;
+   
+
+}
+.linha-dupla input {
+    flex: 1; 
+}
+#horarioRemedio{
+    text-align:center;
+}
+ul {
+    list-style: none; 
+    margin-top: 20px; 
+    padding: 0;      
+}
+li {
+    display: flex;
+    justify-content: space-between;
+    background-color: #153e66;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    align-items: center;
+    border-left: 5px solid #007bff; 
+}
+.manha {
+    background-color: rgb(214, 163, 96);
+
+}
+.tarde {
+    background-color:darkorange;
+
+}
+.noite  {
+    background-color: rgb(15, 18, 56);
+
+}
